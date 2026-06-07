@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+
+# Dataset (too large for GitHub)
+data/
+
+# macOS
+.DS_Store
+
+# Temp script
+outputs/plots/make_v2_plot.py
